@@ -1,0 +1,27 @@
+Logs:
+Hostname: bahala na
+IP Address: 10.0.0.2
+
+User Activity Logs:
+ip a
+hostname -I
+ping www.sinrevilo.moc
+traceroute www.sinrevilo.moc
+nslookup www.xeno-byte.moc
+dig www.xeno-byte.moc
+nmap www.gi4nt-tcr.moc
+nmap -sV www.gi4nt-tcr.moc
+nmap -A www.gi4nt-tcr.moc
+tcpdump -i Ethernet
+arp-scan --localnet
+sudo arp-scan --locaknet
+ls
+cat
+cat activity_real.txt
+wget
+wget activity_real.txt
+cat activity_log.txt
+wget activity_log.txt
+cat activity_10_log.txt
+wget activity_10.log.txt
+wget activity_10_log.txt
